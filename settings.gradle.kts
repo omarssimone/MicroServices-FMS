@@ -1,0 +1,5 @@
+include("FileService")
+include("UserDetailService")
+include("ApiGateway")
+include("FilePortalFrontend")
+include("AIProcessingService")
